@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Chewy&family=Playwrite+AU+NSW:wght@100..400&display=swap");
+.chewy-regular {
+  font-family: "Chewy", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background-image: url(imgs/Notes.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+button {
+  margin-top: 120px;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+  font-size: 22px;
+  background-image: url(imgs/btn.svg);
+  background-size: cover;
+  width: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 65px;
+  background-repeat: no-repeat;
+  padding-top: 10px;
+  color: white;
+  text-shadow: 0.6px 0.4px rgba(0, 0, 0, 0.5);
+}
+.notes {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  overflow-y: scroll;
+}
+.notes > .note {
+  flex: 0 0 20%;
+  height: 200px;
+  margin: 10px;
+  display: none;
+  position: relative;
+  background-color: transparent;
+  outline: 0;
+  background-image: url(imgs/txt.svg);
+  background-size: cover;
+  font-family: Consolas, Monaco, "Courier New", monospace;
+  transform: rotate(-5deg);
+}
+.note > .text {
+  width: 77%;
+  height: 73%;
+  border: 0;
+  font-size: 14px;
+  outline: 0;
+  position: absolute;
+  bottom: 5%;
+  right: 12%;
+  padding: 5px;
+  text-align: center;
+}
+.note > img {
+  position: absolute;
+  right: 40px;
+  top: 20px;
+  width: 12%;
+}
+button:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: all ease 0.5s;
+}
+.note > img:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: all ease 0.5s;
+}
+.note:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  transition: all ease 0.5s;
+}
+.notes::-webkit-scrollbar {
+  width: 0;
+}
